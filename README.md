@@ -10,6 +10,7 @@
 - Shows an unavailable message and returns HTTP 503 if rates cannot be loaded and no usable cached data is available.
 - The `CursValutarBNR` class also provides methods for retrieving individual rates and converting amounts, but the current page is a rates table only.
 - The `CursValutarAnual` class reads the current year's BNR annual XML feed, caches it for one hour, and indexes rates by publication date.
+- `CursValutarZilnic.php` displays the current year's daily EUR, USD, and GBP rates grouped by month, with each currency's monthly minimum and maximum. Only published dates are shown; missing rates appear as a dash and are excluded from extrema.
 - The `CursValutar10days` class reads the latest ten days from BNR's `nbrfxrates10days.xml` feed, caches it for one hour, and provides the same date-indexed rate methods as `CursValutarAnual`.
 - `EvolutieValutaEUR.php` displays the EUR/RON rate for the latest ten days and its absolute and percentage variation from the previous published rate.
 - `EvolutieValutaUSD.php` displays the USD/RON rate for the latest ten days and its absolute and percentage variation from the previous published rate.
@@ -30,7 +31,7 @@ cd curs-valutar.net
 php -S localhost:8000
 ```
 
-Open <http://localhost:8000> for current rates, <http://localhost:8000/CursulMediuValutar.php> for monthly average EUR, USD, and GBP rates, or <http://localhost:8000/EvolutieValutaEUR.php>, <http://localhost:8000/EvolutieValutaUSD.php>, and <http://localhost:8000/EvolutieValutaGBP.php> for recent EUR/RON, USD/RON, and GBP/RON changes.
+Open <http://localhost:8000> for current rates, <http://localhost:8000/CursValutarZilnic.php> for daily rates and monthly minima/maxima, <http://localhost:8000/CursulMediuValutar.php> for monthly average EUR, USD, and GBP rates, or <http://localhost:8000/EvolutieValutaEUR.php>, <http://localhost:8000/EvolutieValutaUSD.php>, and <http://localhost:8000/EvolutieValutaGBP.php> for recent EUR/RON, USD/RON, and GBP/RON changes.
 
 ## Tech stack
 
