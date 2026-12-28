@@ -83,7 +83,7 @@ try {
 		<link rel="icon" type="image/png" href="romania-flag-square-icon-256.png">
 		<link rel="apple-touch-icon" href="romania-flag-square-icon-256.png">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 		<style type="text/css">
 			body { display: flex; flex-direction: column; min-height: 100vh; }
 			header, footer { background: black; color: white; padding: 1rem; text-align: center; position: sticky; z-index: 1000; }
@@ -137,11 +137,11 @@ try {
 				</div>
 				<p class="text-center text-muted small">Sursa: <?= h($bnr->getPublisher()) ?></p>
 			<?php endif; ?>
-            <p class="text-center"><a href="/">Acasă</a> | <a href="CursulMediuValutar.php">Cursuri medii lunare EUR, USD și GBP</a> | <a href="EvolutieValutaUSD.php">Evoluție USD/RON</a> | <a href="EvolutieValutaGBP.php">Evoluție GBP/RON</a></p>
+			<p class="text-center"><a href="/">Acasă</a> | <a href="CursulMediuValutar.php">Cursuri medii lunare EUR, USD și GBP</a> | <a href="EvolutieValutaUSD.php">Evoluție USD/RON</a> | <a href="EvolutieValutaGBP.php">Evoluție GBP/RON</a></p>
 		</main>
 		<footer>
 			Website dezvoltat de <a href="https://www.moga.doctor/" target="_blank">Stefan-Mihai MOGA</a>
 		</footer>
-		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9JcYn3v7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
 	</body>
 </html>
